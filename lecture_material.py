@@ -1605,6 +1605,8 @@ import copy
 # print(int[3::2])
 # print(int[4::-2])
 
+
+
 # nest=(1,2,3,(4,5,6),(7,8,9))
 
 # print(nest[3][0])
